@@ -10,7 +10,7 @@
     "deploy:ganache": "hardhat run scripts/deploy.js --network ganache",
     "donate-test": "hardhat run scripts/donate-test.js --network localhost",
     "donate-test2": "hardhat run scripts/donate-test2.js --network localhost",
-    "refund-test": "hardhat run scripts/refund-test.js --network localhost",
+    "refund-test": "hardhat run scripts/refund-test.js --network hardhat",
     "balances": "hardhat run scripts/balances.js --network localhost",
     "node": "hardhat node"
   },
